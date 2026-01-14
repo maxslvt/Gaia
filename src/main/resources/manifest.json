@@ -1,0 +1,17 @@
+{
+  "Group": "com.zodiac",
+  "ID": "gaia",
+  "Name": "Gaia",
+  "Version": "1.0.0",
+  "Description": "Description of your plugin",
+  "Main": "com.zodiac.gaia.Gaia",
+  "Authors": [
+    {
+      "Name": "Siann"
+    }
+  ],
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false
+}
